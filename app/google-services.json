@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "581806963667",
+    "firebase_url": "https://primerdb-ef158-default-rtdb.firebaseio.com",
+    "project_id": "primerdb-ef158",
+    "storage_bucket": "primerdb-ef158.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:581806963667:android:15581c152ebe8553b8cd26",
+        "android_client_info": {
+          "package_name": "com.example.primer3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAT6fomrd7Cj1Uhh8mTrW9HxNUGOgkfMTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

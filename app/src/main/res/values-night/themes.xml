@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Primer3" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#052659</item>
+        <item name="colorPrimaryVariant">@android:color/white</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:fontFamily">@font/adlam_display</item>
+    </style>
+
+    <style name="Theme.Primer3" parent="Base.Theme.Primer3" />
+</resources>

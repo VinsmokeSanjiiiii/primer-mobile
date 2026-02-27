@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_centerHorizontal="true"
+    android:padding="30dp"
+    android:background="@drawable/bg1"
+    android:gravity="center"
+    app:layout_constraintWidth_percent="0.8"
+    app:layout_constraintHeight_percent="0.8">
+
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="wrap_content"
+        android:layout_height="150dp"
+        android:src="@drawable/logo1"
+        android:padding="10dp"
+        android:layout_marginBottom="60dp"
+        android:layout_marginTop="115dp"/>
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/emailEditText"
+            android:background="@drawable/txt_bg1"
+            android:layout_width="350dp"
+            android:layout_height="50dp"
+            android:padding="13dp"
+            android:textSize="15sp"
+            android:drawablePadding="10dp"
+            android:hint="Username"
+            android:fontFamily="@font/adlam_display"
+            android:drawableLeft="@drawable/user"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:layout_marginBottom="10dp"
+            android:inputType="textEmailAddress"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:scrollHorizontally="true" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:background="@drawable/txt_bg1"
+            android:id="@+id/passwordEditText"
+            android:layout_width="350dp"
+            android:layout_height="50dp"
+            android:layout_centerHorizontal="true"
+            android:hint="Password"
+            android:fontFamily="@font/adlam_display"
+            android:drawableStart="@drawable/lock"
+            android:paddingStart="18dp"
+            android:padding="13dp"
+            android:textSize="15sp"
+            android:drawablePadding="10dp"
+            android:inputType="textPassword"/>
+
+        <ImageView
+            android:id="@+id/showPasswordIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/hide"
+            android:layout_centerVertical="true"
+            android:layout_alignEnd="@+id/passwordEditText"
+            android:paddingEnd="20dp"/>
+
+    </RelativeLayout>
+
+    <Switch
+        android:id="@+id/rememberMeSwitch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="110dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:fontFamily="@font/adlam_display"
+        android:text="Remember Me"
+        android:textSize="12sp"
+        tools:ignore="UseSwitchCompatOrMaterialXml,TouchTargetSizeCheck" />
+
+    <Button
+        android:id="@+id/loginButton"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:text="Login"
+        android:textSize="12sp"
+        android:fontFamily="@font/adlam_display"
+        android:textColor="#fff"
+        android:background="@drawable/btn3"
+        android:backgroundTint="@color/blue1"
+        android:layout_marginBottom="0dp"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="@android:style/Widget.ProgressBar.Horizontal"
+        android:layout_width="150dp"
+        android:layout_height="10dp"
+        android:progressDrawable="@drawable/custom_progress"
+        android:layout_marginTop="5dp"
+        android:max="100"
+        android:progress="30"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/errorMessageTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:fontFamily="@font/adlam_display"
+        android:textColor="#ff0000"
+        android:textSize="12sp" />
+
+    <Button
+        android:background="@drawable/btn_bg_small"
+        android:id="@+id/retryButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Retry"
+        android:fontFamily="@font/adlam_display"
+        android:visibility="gone"
+        android:backgroundTint="@color/red"
+        android:textColor="@android:color/white"
+        android:layout_below="@id/percentText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"/>
+
+</LinearLayout>
